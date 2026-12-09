@@ -23,7 +23,7 @@ The project follows a structured analytics process using Python, SQL, Power BI, 
 | Pandas | Data manipulation and cleaning |
 | NumPy | Numerical operations |
 | Matplotlib & Seaborn | Exploratory data visualization |
-| PostgreSQL / MySQL / SQL Server | Database management and SQL analysis |
+| PostgreSQL| Database management and SQL analysis |
 | Power BI | Interactive dashboard creation |
 | Gamma AI | Presentation creation |
 | Jupyter Notebook | Python development environment |
